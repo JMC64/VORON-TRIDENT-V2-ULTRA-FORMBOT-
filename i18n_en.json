@@ -1,0 +1,19 @@
+{
+ "notes": {},
+ "ui": {},
+ "remarks": [
+  {
+   "src": "How the notes are placed",
+   "kind": "info",
+   "where": {
+    "tri": [
+     "_general"
+    ],
+    "sb": [
+     "_general"
+    ]
+   },
+   "text": "The notes are read from FORMBOT/Voron-Trident (Build Notes/README.md) each time the manual is built. Trident page numbers are matched to the steps of this manual, which uses the same Trident manual version (2026-06-24). Formbot's Stealthburner page numbers come from an older Stealthburner manual edition, so those notes, and the SB2209, Cartographer, LED, camera and Nevermore notes, are placed by content."
+  }
+ ]
+}

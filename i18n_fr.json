@@ -1,0 +1,321 @@
+{
+ "notes": {
+  "__intro__": {
+   "text": "Ces notes concernent le kit **Voron Trident R2 Ultra**. Par rapport à la Trident d'origine, ce kit utilise :\n- un capteur Cartographer au lieu de la sonde inductive (c'est ton endstop Z et il fait le maillage du plateau) ;\n- une tête CAN (BTT EBB SB2209 avec la carte SB0000) et un ombilical avec bras articulé métallique au lieu des chaînes X/Y ;\n- une Manta M8P V2.0 avec CB1 au lieu d'une Spider et d'un Raspberry Pi ;\n- des bandes LED RGB, une caméra USB grand angle et un filtre Nevermore ;\n- un écran tactile HDMI 5\" au lieu du mini LCD 12864.\n\nPars du [manuel Voron Trident d'origine](https://github.com/VoronDesign/Voron-Trident/tree/main/Manual). Tous les numéros de page renvoient au manuel Trident version 2026-06-24 (date en couverture), la même que ce manuel interactif.\n\nLe manuel Trident décrit une Trident 250 : certaines cotes semblent fausses sur une 300 ou une 350.\n\nGarde sous la main le [schéma de câblage R2 Ultra](https://drive.google.com/file/d/1w0YmK1xQabI2Orq0_y4zPkoxEhtofWub/view?usp=sharing) et la [notice R2 Ultra](https://drive.google.com/file/d/1T1pCWad97N0SlEQknry2k6rlXmg9pacp/view?usp=sharing).",
+   "hash": "139e77fc9e"
+  },
+  "P. 60-63 Trident manual:": {
+   "text": "Monte le boîtier pour microswitch (p. 60-61) : ton endstop Y se place sous le support du moteur A. Saute la butée pour carte endstop XY (p. 62) et utilise la M5x16 BHCS de la p. 63, pas la variante « sensorless homing ».",
+   "hash": "367e59e2f3"
+  },
+  "P. 72-75 Trident manual:": {
+   "text": "Le manuel ne visse qu'un trou sur deux. Si ton rail a un nombre pair de trous (selon la taille de ta machine), pars des extrémités vers le centre et visse les deux trous du centre, comme l'explique la p. 71.\n\nPetit rappel : les chariots glissent très facilement… y compris hors du rail. Un chariot tombé est probablement fichu. Remets TOUJOURS les petites butées en caoutchouc noir sur le rail (dans les trous sans vis) tant que l'imprimante ne tourne pas !",
+   "hash": "11b2d9f637"
+  },
+  "P. 121 & 139 Trident manual:": {
+   "text": "Saute le pont de chaîne XY : tu utilises un ombilical, sans chaîne en X et Y. À la p. 139, fixe le joint XY avec des M5x10 BHCS, comme le dit le manuel pour les montages à ombilical.",
+   "hash": "78ccc6a7f1"
+  },
+  "P. 126 Trident manual:": {
+   "text": "Utilise la pièce couleur simple. Ton endstop X est sur la tête et ton endstop Y sous le support du moteur A : la version pour carte endstop XY est inutile.",
+   "hash": "9ab98e7f03"
+  },
+  "P. 135 Trident manual:": {
+   "text": "Ici aussi, un trou sur deux. Avec un nombre pair de trous, pars des extrémités vers le centre et visse les deux trous du centre (p. 71).\n\nPetit rappel (encore) : remets TOUJOURS les butées en caoutchouc noir sur le rail (dans les trous sans vis) tant que l'imprimante ne tourne pas ! Un chariot tombé est probablement fichu.",
+   "hash": "7e424d5d14"
+  },
+  "P. 146-147 & 155-157 Trident manual:": {
+   "text": "Ces pages montent le chariot X d'origine. Ce kit utilise le Cartographer au lieu de la sonde inductive. Monte le chariot X avec le support Cartographer comme dans la [doc Cartographer](https://docs.cartographer3d.com/cartographer-probe/installation-and-setup/probe-installation/stealthburner-cw2-mount/), et pince les courroies A et B dedans aux mêmes endroits que sur le chariot d'origine (p. 147 et p. 155-157). Vérifie que les deux courroies ont exactement la même longueur et le même nombre de dents !",
+   "hash": "8fb766a694"
+  },
+  "P. 162-163 Trident manual:": {
+   "text": "À sauter : pas de sonde inductive, le Cartographer la remplace.",
+   "hash": "e006617f1d"
+  },
+  "P. 170-171 & 185 Trident manual:": {
+   "text": "À sauter : pas de cet endstop Z, c'est le Cartographer qui sert d'endstop Z.",
+   "hash": "c93406ecd0"
+  },
+  "P. 188-189 Trident manual:": {
+   "text": "Passe au [manuel Stealthburner](https://github.com/VoronDesign/Voron-Stealthburner/tree/main/Manual) (ou au manuel interactif Stealthburner). La tête terminée se monte sur le chariot X plus tard.",
+   "hash": "2017d5d215"
+  },
+  "P. 13 Stealthburner manual:": {
+   "text": "Tu utilises une carte de tête : pose ces deux inserts.",
+   "hash": "14f4e620e5"
+  },
+  "P. 14 Stealthburner manual:": {
+   "text": "À sauter.",
+   "hash": "3da474537a"
+  },
+  "P. 30 Stealthburner manual:": {
+   "text": "Suis [cette vidéo](https://www.youtube.com/watch?v=ly22qmB3NxE&t=1s) pour régler l'engrènement du CW2.\n\nEt [cette vidéo](https://www.youtube.com/watch?v=L1gxBCiE0pk) pour régler l'anti-écrasement (Anti-Squish).",
+   "hash": "47057cc065"
+  },
+  "P. 31 Stealthburner manual:": {
+   "text": "À sauter pour l'instant : l'ancrage version Formbot se pose plus tard.",
+   "hash": "0edb09fc32"
+  },
+  "P. 34 Stealthburner manual:": {
+   "text": "Ne visse pas encore le cache-câbles avec la M3x6 BHCS : il faudra y accéder plus tard.",
+   "hash": "7217a7c3b5"
+  },
+  "P. 36-43 Stealthburner manual:": {
+   "text": "Toutes les hotends se montent à peu près pareil ; ton support de hotend et ta hotend auront un autre aspect. Avec la hotend TZ V6 2.0, utilise les pièces de tête V6.",
+   "hash": "1d73a929fd"
+  },
+  "P. 46-51 Stealthburner manual:": {
+   "text": "Fais très attention aux fils : on les arrache facilement de la carte LED, et cette LED et les suivantes ne marchent plus.",
+   "hash": "c05b8bd6f4"
+  },
+  "P. 53 Stealthburner manual:": {
+   "text": "Vérifie le sens du ventilateur (flèches sur le boîtier). L'autocollant est au dos, côté hotend. Le ventilateur doit souffler vers la hotend, pas aspirer : sinon il détruit le ventilateur et tout le support de hotend par remontée de chaleur (heat creep).",
+   "hash": "eb4c757836"
+  },
+  "P. 56 Stealthburner manual:": {
+   "text": "Ne visse pas le ventilateur 5015 dans la façade : la carte ventilateur SB0000 s'y installera plus tard.",
+   "hash": "dc36dd810b"
+  },
+  "P. 58 Stealthburner manual:": {
+   "text": "Les pièces de la Stealthburner sont presque terminées. Il reste à installer la carte CAN et à faire un premier câblage : passe au [manuel SB2209 RP2040](https://github.com/bigtreetech/EBB/tree/master/EBB%20SB2209%20CAN%20%28RP2040%29/Build%20Guide).",
+   "hash": "1a55d243cb"
+  },
+  "P. 02 SB2209 manual:": {
+   "text": "Visse maintenant le ventilateur 5015 avec la carte SB0000 :)",
+   "hash": "738e89fcde"
+  },
+  "P. 03/04 SB2209 manual:": {
+   "text": "Choisis Vin (24 V) pour tous les ventilateurs. GND sur GND et 24 V sur 24 V ! Sinon, fumée magique garantie.",
+   "hash": "c224571069"
+  },
+  "P. 05 SB2209 manual:": {
+   "text": "À sauter.",
+   "hash": "3da474537a"
+  },
+  "P. 06 SB2209 manual:": {
+   "text": "GND sur GND, signal sur signal et 24 V sur 24 V ! Sinon, fumée magique garantie.",
+   "hash": "9cb92713ca"
+  },
+  "P. 13 SB2209 manual:": {
+   "text": "Règle les interrupteurs : 1 sur ON, 2 sur ON, 3 sur OFF, 4 sur ON.",
+   "hash": "8d56e736dc"
+  },
+  "P. 15 SB2209 manual:": {
+   "text": "À sauter.",
+   "hash": "3da474537a"
+  },
+  "P. 16 SB2209 manual:": {
+   "text": "Utilise l'endstop étiqueté « To CAN_Endstop », celui au fil court : c'est ton endstop X.",
+   "hash": "a9523f111a"
+  },
+  "P. 18 SB2209 manual:": {
+   "text": "À sauter.",
+   "hash": "3da474537a"
+  },
+  "P. 19 SB2209 manual:": {
+   "text": "À sauter : la Stealthburner sera assemblée plus tard.",
+   "hash": "d85c6fe439"
+  },
+  "P. 24 SB2209 manual:": {
+   "text": "Dénude un peu plus la gaine pour avoir assez de longueur de fil jusqu'à l'alimentation et jusqu'au port CAN. Le flash de la carte de tête se fait plus tard.\n\nMets la gaine serrée autour du câble.\n\nMonte maintenant la tête terminée sur le chariot X.",
+   "hash": "0071e2c91e"
+  },
+  "Cartographer:": {
+   "text": "Branche le câble du Cartographer sur la carte SB0000 comme sur le [schéma de câblage R2 Ultra](https://drive.google.com/file/d/1w0YmK1xQabI2Orq0_y4zPkoxEhtofWub/view?usp=sharing). La version CAN du Cartographer fonctionne en **5 V** : en 24 V il est détruit sans réparation possible, vérifie deux fois les broches !\n\nLe dessous du Cartographer doit être 2,6 à 3 mm au-dessus de la pointe de la buse, sans métal juste au-dessus de la bobine (voir la [doc Cartographer](https://docs.cartographer3d.com/cartographer-probe/installation-and-setup/probe-installation/)).\n\nUtilise le brosse-buse en silicone fourni avec le Cartographer, monté sur le portique avec le [Nozzle Clean Mod](https://www.printables.com/model/882364-new-version-adjustable-gantry-mounted-nozzle-seal). En mode « touch », le Cartographer touche le plateau avec la buse : elle doit être propre.\n\nTête et Cartographer sont terminés et montés. Reprends à la p. 190 du manuel Trident.",
+   "hash": "e2be08f381"
+  },
+  "P. 205-209 Trident manual:": {
+   "text": "Tourne les rails DIN de 90° par rapport à la disposition d'origine. Le schéma de câblage le dit aussi : les rails DIN doivent être parallèles aux extrusions du plateau, sinon les fils risquent d'être trop courts.",
+   "hash": "f8e8a4c4e8"
+  },
+  "P. 214-216 Trident manual:": {
+   "text": "À sauter : pas de Raspberry Pi ni d'alimentation 5 V. Monte à la place le CB1 / CM4 sur la Manta.",
+   "hash": "0b595fb97e"
+  },
+  "P. 224 Trident manual:": {
+   "text": "Tu utilises à la place le répartiteur d'alimentation 3-en-6 (3in6).",
+   "hash": "b9acc9a67f"
+  },
+  "P. 228 Trident manual:": {
+   "text": "Petit rappel : pas d'alimentation 5 V.",
+   "hash": "5088513d0a"
+  },
+  "P. 229 Trident manual:": {
+   "text": "Petit rappel : pas de Raspberry Pi.",
+   "hash": "2666e1e697"
+  },
+  "P. 231 Trident manual:": {
+   "text": "À sauter : le Cartographer est ton endstop Z, l'endstop X est branché sur la SB2209 (p. 16 du manuel SB2209) et l'endstop Y est sous le support du moteur A (p. 60-61).",
+   "hash": "0551b8be98"
+  },
+  "P. 234-236 Trident manual:": {
+   "text": "À sauter ; configure plutôt ta Manta ainsi :\n\n[Cavaliers / pilotes M8P_v2](https://github.com/FORMBOT/Voron-Trident/blob/main/Diagrams/M8P_config.pdf)\n\nPose un cavalier sur toutes les broches marquées en jaune, puis, une fois les cavaliers en place, mets les TMC2209 avec leur radiateur sur tous les emplacements entourés en bleu.",
+   "hash": "d1a857c5f5"
+  },
+  "P. 238 Trident manual:": {
+   "text": "Vérifie le sélecteur 115 V / 230 V de l'alimentation 24 V et règle-le sur la tension de ton secteur (photo dans le schéma de câblage).",
+   "hash": "e11aa24c60"
+  },
+  "P. 240-242 & 247 Trident manual:": {
+   "text": "Le secteur passe par le répartiteur 3-en-6 au lieu des Wago : suis le [schéma de câblage R2 Ultra](https://drive.google.com/file/d/1w0YmK1xQabI2Orq0_y4zPkoxEhtofWub/view?usp=sharing). Oublie les câbles vers l'alimentation 5 V.",
+   "hash": "7e16cab042"
+  },
+  "P. 243 Trident manual:": {
+   "text": "Les câbles de l'endstop Z sont inutiles.",
+   "hash": "5ce64d6922"
+  },
+  "P. 244-245 Trident manual:": {
+   "text": "Le Nevermore se place sous le plateau et son câble passe aussi par la chaîne Z. Pour l'installer maintenant, voir la note Nevermore.",
+   "hash": "f9d372f3b9"
+  },
+  "P. 246 Trident manual:": {
+   "text": "Sois sûr à **100 %** que les câbles du SSR sont bien branchés, **sinon ton imprimante n'est _pas_ sûre à mettre sous tension**.",
+   "hash": "ed75b1f71a"
+  },
+  "P. 248 Trident manual:": {
+   "text": "À sauter : pas de Raspberry Pi standard.",
+   "hash": "b8b24f55a6"
+  },
+  "P. 249-252 Trident manual:": {
+   "text": "Ces étapes sont pour une Fysetc Spider et un Raspberry Pi. Suis plutôt le [schéma de câblage R2 Ultra](https://drive.google.com/file/d/1w0YmK1xQabI2Orq0_y4zPkoxEhtofWub/view?usp=sharing).\n\nPour l'instant, branche le SSR, le 24 V de l'alimentation 24 V et la thermistance du plateau. Le câble d'endstop Z est inutile.\n\nBranche le moteur B (moteur gauche) sur X Motor.",
+   "hash": "e033513f79"
+  },
+  "P. 253-263 Trident manual:": {
+   "text": "À sauter : tu utilises un ombilical avec bras articulé métallique en X et Y. Photos p. 7-13 de la [notice R2 Ultra](https://drive.google.com/file/d/1T1pCWad97N0SlEQknry2k6rlXmg9pacp/view?usp=sharing) :\n\nEnfile le support rouge et le presse-étoupe PG7 sur le câble CAN, en laissant 14 cm de câble entre le connecteur et le support. Passe la gaine annelée sur le câble, attache le bras articulé dessus (13 cm, comme sur la notice) et serre bras et câble ensemble avec des colliers.\n\nFixe le support rouge sur l'extrudeur avec des M3x20 et M3x8 SHCS ([support d'ombilical CAN](https://www.printables.com/model/464735-pg7-cnlinko-lp-12-mount-for-sb2209-sb2240)) et branche le câble sur la carte CAN.\n\nFixe la charnière sur l'extrusion du haut avec une M5x10 FHCS et un écrou en T M5, puis le bras sur la charnière.\n\nPasse le câble par le trou du coin arrière droit vers le compartiment électronique, avec le câble du moteur A et celui de l'endstop Y. Pose les clips sur l'extrusion, gaine les câbles et attache-les à l'extrusion avec des colliers. Fixe la pièce de finition en bas avec une M3x8 SHCS et un écrou en T M3.\n\nBranche le câble CAN sur le port CAN de la M8P (repéré sur le schéma) et les deux fils d'alimentation sur l'alimentation 24 V : rouge sur « + », noir sur « - ». Si les fils te semblent trop courts, tu n'as pas fait [cette étape](https://github.com/FORMBOT/Voron-Trident/tree/main/Build%20Notes#p-24-sb2209-manual) (dénuder davantage, SB2209 p. 24).",
+   "hash": "5133ab83f1"
+  },
+  "P. 264 Trident manual:": {
+   "text": "L'endstop X est déjà branché sur la SB2209 ; branche l'endstop Y comme sur le schéma de câblage.",
+   "hash": "b709fbbf39"
+  },
+  "P. 265 & 267 Trident manual:": {
+   "text": "À sauter : moteur d'extrudeur, hotend, ventilateurs et capteur sont tous branchés sur la carte de tête, pas sur la M8P.",
+   "hash": "da8cc1c143"
+  },
+  "P. 266 Trident manual:": {
+   "text": "Branche le moteur A (moteur droit) sur Y Motor. Les ventilateurs de cette page sont sur la carte de tête.",
+   "hash": "3fc5d5f64c"
+  },
+  "P. 268 Trident manual:": {
+   "text": "Branche les trois moteurs Z sur Z0, Z1 et Z2 comme sur le schéma de câblage.",
+   "hash": "e05ae708c9"
+  },
+  "P. 271 & 273-275 & 278 Trident manual:": {
+   "text": "Saute les étapes de l'écran LCD (à la p. 278, seulement la partie LCD) et monte à la place l'écran tactile avec le [support BTT HDMI5 V1.2](https://www.printables.com/model/926845-btt-hdmi5-v12-display-mount-voron). Branche-le sur la M8P avec les câbles HDMI et USB, comme sur le schéma de câblage.",
+   "hash": "ba619835f6"
+  },
+  "P. 286 & 288 Trident manual:": {
+   "text": "Câble les deux ventilateurs du compartiment électronique d'après le [schéma de câblage R2 Ultra](https://drive.google.com/file/d/1w0YmK1xQabI2Orq0_y4zPkoxEhtofWub/view?usp=sharing). Le Nevermore va sur le port ventilateur juste à côté (voir plus bas). Les câbles LCD de la p. 288 sont inutiles.",
+   "hash": "bd83a58a6a"
+  },
+  "P. 289-290 Trident manual:": {
+   "text": "Ne ferme pas encore le compartiment électronique : il faudra y accéder pour flasher les cartes (et pour les LED RGB, la caméra et le Nevermore).",
+   "hash": "091ac0fc00"
+  },
+  "RGB LED strips:": {
+   "text": "Les bandes vont sur les extrusions du haut gauche et droite. Photos p. 5-7 de la [notice R2 Ultra](https://drive.google.com/file/d/1T1pCWad97N0SlEQknry2k6rlXmg9pacp/view?usp=sharing).\n\nRemonte le câble RGB par le coin arrière droit. Fais passer un bout le long de l'arrière vers l'extrusion du haut gauche, l'autre vers l'extrusion du haut droite.\n\nFixe les bandes sur les extrusions du haut avec les colonnes isolantes en bakélite, des écrous en T M3 et des M3x12 SHCS.\n\nBranche le câble sur le port « RGB Strips » de la M8P, comme sur le [schéma de câblage R2 Ultra](https://drive.google.com/file/d/1w0YmK1xQabI2Orq0_y4zPkoxEhtofWub/view?usp=sharing). GND sur GND et signal sur signal ! Sinon, fumée magique garantie.\n\nFais-le avant de poser les panneaux (p. 291 et suivantes) : le passage du câble est bien plus simple maintenant.",
+   "hash": "97121baf0a"
+  },
+  "USB camera:": {
+   "text": "La caméra se place sur l'extrusion avant du haut. Photos p. 1-5 de la [notice R2 Ultra](https://drive.google.com/file/d/1T1pCWad97N0SlEQknry2k6rlXmg9pacp/view?usp=sharing).\n\nMets deux écrous M5 à bille dans l'extrusion avant du haut.\n\nPasse le câble USB par le petit trou du coin avant, depuis le bas, loge-le dans la rainure de l'extrusion verticale et couvre-le avec la bande de finition.\n\nFixe la pièce noire sur l'extrusion avant du haut avec des M5x10 BHCS et branche le câble USB sur la caméra.\n\nVisse la caméra sur la pièce rouge avec des vis autotaraudeuses M2x10, puis emboîte la pièce rouge dans la noire à la main. Couvre le reste du câble avec la bande de finition.\n\nBranche l'autre bout sur un port USB de la M8P (voir schéma). La caméra se configure plus tard dans l'interface web, après le flash.",
+   "hash": "a3e3aa215d"
+  },
+  "Nevermore air filter:": {
+   "text": "Le Nevermore se place sous le plateau. Photos p. 14-19 de la [notice R2 Ultra](https://drive.google.com/file/d/1T1pCWad97N0SlEQknry2k6rlXmg9pacp/view?usp=sharing).\n\nEnfonce les écrous M3 en laiton dans les pièces au fer à souder, comme des inserts. Mets le sachet de charbon actif dans la pièce rouge et visse le couvercle.\n\nPose les aimants, range les câbles dans la rainure et mets les soufflantes. Place les connecteurs Wago dans leur logement et fixe le support avec des M3x12 BHCS.\n\nBranche les fils des ventilateurs sur les Wago : rouges sur « + », noirs sur « - ».\n\nMets des écrous en T M5 dans l'extrusion gauche sous le plateau et fixe le boîtier avec des M5x10 BHCS. Assemble ensuite les deux boîtiers : les aimants les tiennent.\n\nPasse le câble par la chaîne Z jusqu'au compartiment électronique et branche-le sur le port ventilateur Nevermore de la M8P, comme sur le schéma.",
+   "hash": "d2d7f278a3"
+  },
+  "__final__": {
+   "text": "Ne mets pas l'imprimante sous tension si tu n'es pas sûr à 100 % de ton câblage ! Et relis la [notice R2 Ultra](https://drive.google.com/file/d/1T1pCWad97N0SlEQknry2k6rlXmg9pacp/view?usp=sharing).",
+   "hash": "8aa1908724"
+  }
+ },
+ "ui": {
+  "skip": "À sauter",
+  "change": "Modification",
+  "info": "Info",
+  "warn": "Attention",
+  "remark": "Remarque (Claude)",
+  "original": "Texte Formbot d'origine",
+  "untranslated": "pas encore traduit",
+  "stale": "note modifiée par Formbot, traduction à revoir",
+  "title": "Notes Formbot",
+  "lede": "Notes du kit Formbot Trident R2 Ultra (dépôt GitHub FORMBOT/Voron-Trident), rattachées aux étapes de ce manuel. Les étapes concernées portent un point orange dans la barre du bas.",
+  "general": "Général",
+  "withNote": "Étapes avec une note",
+  "unplaced": "Notes non rattachées",
+  "button": "Formbot",
+  "tick": "note Formbot"
+ },
+ "remarks": [
+  {
+   "src": "Placement des notes",
+   "kind": "info",
+   "where": {
+    "tri": [
+     "_general"
+    ],
+    "sb": [
+     "_general"
+    ]
+   },
+   "text": "Les notes sont lues dans le dépôt FORMBOT/Voron-Trident (Build Notes/README.md) à chaque construction du manuel. Les pages Trident sont rattachées automatiquement aux étapes de ce manuel, qui suit la même version du manuel Trident (2026-06-24). Les pages Stealthburner citées par Formbot viennent d'une ancienne édition du manuel Stealthburner : ces notes, comme celles sur la SB2209, le Cartographer, les LED, la caméra et le Nevermore, sont placées d'après leur contenu."
+  },
+  {
+   "src": "Trous des rails (Trident 350)",
+   "kind": "info",
+   "where": {
+    "tri": [
+     "y-rail-l-screws",
+     "y-rail-r-screws"
+    ]
+   },
+   "text": "Rail Y de 20 trous, règle Voron/Formbot « de l'extérieur vers le centre, les deux trous du centre vissés » : trous 1, 3, 5, 7, 9, 10, 11, 12, 14, 16, 18 et 20, soit **12 vis et 12 écrous en T M3 par rail**."
+  },
+  {
+   "src": "Trous des rails (Trident 350)",
+   "kind": "info",
+   "where": {
+    "tri": [
+     "x-rail"
+    ]
+   },
+   "text": "Rail X MGN12 de 16 trous : trous 1, 3, 5, 7, 8, 9, 10, 12, 14 et 16, soit **10 vis et 10 écrous en T M3**. Avec les rails Y à 12 et les rails Z (15 trous) à 8, le total d'écrous M3 du montage monte à environ 97 sur les 100 du kit."
+  },
+  {
+   "src": "Chariot X Cartographer",
+   "kind": "info",
+   "where": {
+    "tri": [
+     "bt-hooks",
+     "bt-clamp"
+    ],
+    "sb": [
+     "xc-inserts",
+     "xc-probe"
+    ]
+   },
+   "text": "Formbot fournit aussi ce chariot en STL : STLs/custom STLs/Cartographer/Cartographer CW2 - 2mm back.3mf (dépôt FORMBOT/Voron-Trident). C'est le « beacon_sb_xcarriage 2mm back », en deux moitiés d'environ 21,6 × 32,4 × 74,6 mm qui remplacent x_carriage_frame_left/right, avec le support du capteur intégré."
+  },
+  {
+   "src": "Hotend TZ V6 2.0",
+   "kind": "warn",
+   "where": {
+    "sb": [
+     "hm-markings"
+    ]
+   },
+   "text": "Formbot dit maintenant d'utiliser les pièces de tête **V6** (stealthburner_printhead_v6_r6_front / _rear_cw2) avec la TZ V6 2.0. Si ta hotend est déjà montée dans les pièces Dragon, vérifie la hauteur de la buse avant de régler le Cartographer."
+  },
+  {
+   "src": "Rails DIN tournés",
+   "kind": "info",
+   "where": {
+    "tri": [
+     "wp-din-tnuts",
+     "wp-din-rails"
+    ]
+   },
+   "text": "Le dessin montre la disposition d'origine (rails gauche-droite, supports sur les extrusions gauche et droite, 5 + 4 écrous). Tournés de 90°, les supports passent sur les extrusions avant et arrière (4 + 4 écrous M5) ; le 9e écrou sert au stabilisateur de l'alimentation (étape 165). Les 80 mm centrés du manuel ne tiennent plus : écarte les rails de part et d'autre du moteur Z arrière et fais un essai à blanc avant de visser."
+  }
+ ]
+}
