@@ -1,10 +1,8 @@
 # VORON Trident R2 Ultra (Formbot): offline interactive manual with Formbot's notes
-
- This is a fork of [https://github.com/mairisskuja/voron-trident-r2-interactive-manual]
  
 Linux bash script that downloads the interactive manual for assembling a VORON Trident R2 (and the Stealthburner manual), makes it work offline, and adds Formbot's Trident R2 Ultra build notes on the steps they apply to. Hope this helps others. Feedback / improvements welcome.
 
-Builds the [Voron Trident R2](https://github.com/mairisskuja/voron-trident-r2-interactive-manual) and [Stealthburner R2](https://github.com/mairisskuja/voron-stealthburner-r2-interactive-manual) interactive manuals by Mairis Skuja for **offline** use, and shows the **Formbot Trident R2 Ultra build notes** ([FORMBOT/Voron-Trident](https://github.com/FORMBOT/Voron-Trident/tree/main/Build%20Notes)) on the steps they apply to.
+Builds the [Voron Trident R2](https://github.com/mairisskuja/voron-trident-r2-interactive-manual) and [Stealthburner R2](https://github.com/mairisskuja/voron-stealthburner-r2-interactive-manual) interactive manuals by Mairis Skuja  [https://github.com/mairisskuja/voron-trident-r2-interactive-manual] for **offline** use, and shows the **Formbot Trident R2 Ultra build notes** ([FORMBOT/Voron-Trident](https://github.com/FORMBOT/Voron-Trident/tree/main/Build%20Notes)) on the steps they apply to.
 
 - Each build pulls the latest version of the two manuals and of Formbot's notes.
 - Trident notes are placed automatically from their page numbers (Formbot and the interactive manual both use the Trident manual version 2026-06-24; the build warns if that changes).
